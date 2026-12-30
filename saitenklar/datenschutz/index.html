@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de" data-lang="de">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,31 +8,21 @@
 <meta name="description" content="Datenschutzerklärung der iPhone-App Saitenklar und der Website jsksoft.de.">
 <link rel="icon" href="../../icons/saitenklar.png">
 <link rel="apple-touch-icon" href="../../icons/saitenklar.png">
-<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../style.css">
+<script src="../../lang.js"></script>
 </head>
 <body>
-<header lang="de">
-<nav aria-label="Navigation">
-<a href="../../index.html">Start</a>
-<a href="../../saitenklar/index.html">Saitenklar</a>
-<a href="../../saitenklar/datenschutz/index.html" aria-current="page">Datenschutz</a>
-<a href="../../saitenklar/support/index.html">Support</a>
-</nav>
-<p class="lang"><strong>Deutsch</strong> · <a href="#en" hreflang="en">English</a></p>
-</header>
-<header lang="en">
-<nav aria-label="Navigation">
-<a href="../../index.html#en">Home</a>
-<a href="../../saitenklar/index.html#en">Saitenklar</a>
-<a href="../../saitenklar/datenschutz/index.html#en" aria-current="page">Privacy</a>
-<a href="../../saitenklar/support/index.html#en">Support</a>
-</nav>
-<p class="lang"><a href="#de" hreflang="de">Deutsch</a> · <strong>English</strong></p>
+<header>
+<nav aria-label="Navigation"><a href="../../index.html"><span lang="de">Start</span><span lang="en">Home</span></a>
+<a href="../index.html">Saitenklar</a>
+<a href="../datenschutz/index.html" aria-current="page"><span lang="de">Datenschutz</span><span lang="en">Privacy</span></a>
+<a href="../support/index.html">Support</a></nav>
+<div class="lang" role="group" aria-label="Language / Sprache"><button data-l="de" aria-pressed="false">Deutsch</button> · <button data-l="en" aria-pressed="false">English</button></div>
 </header>
 <main>
-<section lang="de" id="de">
+<section lang="de">
 <h1>Datenschutzerklärung</h1>
-<p>Stand: 29. Dezember 2026. Diese Erklärung gilt für die iPhone-App „Saitenklar“ und für diese Website (jsksoft.de).</p>
+<p>Stand: 30. Dezember 2026. Diese Erklärung gilt für die iPhone-App „Saitenklar“ und für diese Website (jsksoft.de).</p>
 <h2>Verantwortlicher und Kontakt</h2>
 <p>Jens Klinder<br>Jens S. Klinder Software<br>Friedenstr. 4<br>25462 Rellingen<br>Deutschland<br>E-Mail: <a href="mailto:support@jsksoft.de">support@jsksoft.de</a></p>
 <h2>Kurzfassung</h2>
@@ -54,15 +44,15 @@
 <h2>Berichte von Apple</h2>
 <p>Apple stellt Entwicklern zusammengefasste App-Store-Statistiken bereit und, wenn du das in den iOS-Einstellungen erlaubst, Absturzberichte. Die App selbst sendet keine solchen Daten.</p>
 <h2>Diese Website</h2>
-<p>Die Website setzt keine Cookies, nutzt keine Analyse-Dienste und lädt keine externen Schriften oder Skripte.</p>
+<p>Die Website setzt keine Cookies, nutzt keine Analyse-Dienste und lädt keine externen Schriften oder Skripte. Deine Sprachwahl bleibt nur in deinem Browser gespeichert.</p>
 <p>Gehostet wird sie bei GitHub Pages (GitHub, Inc., USA). GitHub erfasst beim Aufruf technisch bedingt Server-Logs, zum Beispiel deine IP-Adresse, um den Dienst sicher zu betreiben; siehe <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">Datenschutzerklärung von GitHub</a>. Rechtsgrundlage ist das berechtigte Interesse an einer sicheren, zuverlässigen Website (Art. 6 Abs. 1 lit. f DSGVO). Der Entwickler hat auf diese Logs keinen Zugriff.</p>
 <h2>Deine Rechte</h2>
 <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit, und du kannst einer Verarbeitung auf Grundlage berechtigter Interessen widersprechen. Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren.</p>
 <p>Der Entwickler speichert außer Support-E-Mails keine Daten über dich. Fragen beantwortet <a href="mailto:support@jsksoft.de">support@jsksoft.de</a>.</p>
 </section>
-<section lang="en" id="en">
+<section lang="en">
 <h1>Privacy Policy</h1>
-<p>Last updated: December 29, 2026. This policy applies to the iPhone app “Saitenklar” and to this website (jsksoft.de).</p>
+<p>Last updated: December 30, 2026. This policy applies to the iPhone app “Saitenklar” and to this website (jsksoft.de).</p>
 <h2>Controller and contact</h2>
 <p>Jens Klinder<br>Jens S. Klinder Software<br>Friedenstr. 4<br>25462 Rellingen<br>Germany<br>Email: <a href="mailto:support@jsksoft.de">support@jsksoft.de</a></p>
 <h2>Summary</h2>
@@ -84,30 +74,14 @@
 <h2>Reports from Apple</h2>
 <p>Apple provides developers with aggregated App Store statistics and, if you allow it in the iOS settings, crash reports. The app itself sends no such data.</p>
 <h2>This website</h2>
-<p>The website sets no cookies, uses no analytics and loads no external fonts or scripts.</p>
+<p>The website sets no cookies, uses no analytics and loads no external fonts or scripts. Your language choice is stored only in your browser.</p>
 <p>It is hosted on GitHub Pages (GitHub, Inc., USA). When you visit, GitHub technically records server logs, for example your IP address, to run the service securely; see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub Privacy Statement</a>. The legal basis is the legitimate interest in a secure, reliable website (Art. 6(1)(f) GDPR). The developer has no access to these logs.</p>
 <h2>Your rights</h2>
 <p>You have the right to access, rectification, erasure, restriction of processing and data portability, and you can object to processing based on legitimate interests. You can also lodge a complaint with a data protection authority.</p>
 <p>Apart from support emails, the developer stores no data about you. For questions, write to <a href="mailto:support@jsksoft.de">support@jsksoft.de</a>.</p>
 </section>
 </main>
-<footer lang="de">
-<p>© jsksoft · Diese Website verwendet keine Cookies und kein Tracking.</p>
-<nav aria-label="Fußzeile">
-<a href="../../index.html">Start</a>
-<a href="../../saitenklar/datenschutz/index.html" aria-current="page">Datenschutz</a>
-<a href="../../saitenklar/support/index.html">Support</a>
-<a href="../../impressum.html">Impressum</a>
-</nav>
-</footer>
-<footer lang="en">
-<p>© jsksoft · This website uses no cookies and no tracking.</p>
-<nav aria-label="Footer">
-<a href="../../index.html#en">Home</a>
-<a href="../../saitenklar/datenschutz/index.html#en" aria-current="page">Privacy</a>
-<a href="../../saitenklar/support/index.html#en">Support</a>
-<a href="../../impressum.html#en">Legal notice</a>
-</nav>
-</footer>
+<footer><div>© jsksoft · <span lang="de">Diese Website verwendet keine Cookies und kein Tracking.</span><span lang="en">This website uses no cookies and no tracking.</span></div>
+<a href="../../impressum.html"><span lang="de">Impressum</span><span lang="en">Legal notice</span></a></footer>
 </body>
 </html>

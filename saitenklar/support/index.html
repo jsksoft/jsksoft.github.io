@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de" data-lang="de">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,29 +7,19 @@
 <meta name="description" content="Hilfe zu Saitenklar: Mikrofon, unruhige Anzeige, Kammerton, Notennamen, Referenztöne und Kontakt.">
 <link rel="icon" href="../../icons/saitenklar.png">
 <link rel="apple-touch-icon" href="../../icons/saitenklar.png">
-<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../style.css">
+<script src="../../lang.js"></script>
 </head>
 <body>
-<header lang="de">
-<nav aria-label="Navigation">
-<a href="../../index.html">Start</a>
-<a href="../../saitenklar/index.html">Saitenklar</a>
-<a href="../../saitenklar/datenschutz/index.html">Datenschutz</a>
-<a href="../../saitenklar/support/index.html" aria-current="page">Support</a>
-</nav>
-<p class="lang"><strong>Deutsch</strong> · <a href="#en" hreflang="en">English</a></p>
-</header>
-<header lang="en">
-<nav aria-label="Navigation">
-<a href="../../index.html#en">Home</a>
-<a href="../../saitenklar/index.html#en">Saitenklar</a>
-<a href="../../saitenklar/datenschutz/index.html#en">Privacy</a>
-<a href="../../saitenklar/support/index.html#en" aria-current="page">Support</a>
-</nav>
-<p class="lang"><a href="#de" hreflang="de">Deutsch</a> · <strong>English</strong></p>
+<header>
+<nav aria-label="Navigation"><a href="../../index.html"><span lang="de">Start</span><span lang="en">Home</span></a>
+<a href="../index.html">Saitenklar</a>
+<a href="../datenschutz/index.html"><span lang="de">Datenschutz</span><span lang="en">Privacy</span></a>
+<a href="../support/index.html" aria-current="page">Support</a></nav>
+<div class="lang" role="group" aria-label="Language / Sprache"><button data-l="de" aria-pressed="false">Deutsch</button> · <button data-l="en" aria-pressed="false">English</button></div>
 </header>
 <main>
-<section lang="de" id="de">
+<section lang="de">
 <h1>Support</h1>
 <p>Fragen, Fehler oder Wünsche? Schreib mir: <a href="mailto:support@jsksoft.de">support@jsksoft.de</a></p>
 <p>In der App geht das auch über Einstellungen → „Support kontaktieren“. Die Mail enthält dann schon App-Version, iOS-Version und Gerätemodell. Du kannst diese Angaben vor dem Senden löschen.</p>
@@ -53,7 +43,7 @@
 <p>Das geht auch ohne Mikrofonerlaubnis über „Mit Referenzton stimmen“. Hörst du nichts, stelle das iPhone lauter. Tiefe Töne klingen über Kopfhörer voller als über den Lautsprecher.</p></details>
 </div>
 </section>
-<section lang="en" id="en">
+<section lang="en">
 <h1>Support</h1>
 <p>Questions, bugs or ideas? Write to me: <a href="mailto:support@jsksoft.de">support@jsksoft.de</a></p>
 <p>You can also do this in the app under Settings → “Contact Support”. The email then already contains the app version, iOS version and device model. You can delete these details before sending.</p>
@@ -78,23 +68,7 @@
 </div>
 </section>
 </main>
-<footer lang="de">
-<p>© jsksoft · Diese Website verwendet keine Cookies und kein Tracking.</p>
-<nav aria-label="Fußzeile">
-<a href="../../index.html">Start</a>
-<a href="../../saitenklar/datenschutz/index.html">Datenschutz</a>
-<a href="../../saitenklar/support/index.html" aria-current="page">Support</a>
-<a href="../../impressum.html">Impressum</a>
-</nav>
-</footer>
-<footer lang="en">
-<p>© jsksoft · This website uses no cookies and no tracking.</p>
-<nav aria-label="Footer">
-<a href="../../index.html#en">Home</a>
-<a href="../../saitenklar/datenschutz/index.html#en">Privacy</a>
-<a href="../../saitenklar/support/index.html#en" aria-current="page">Support</a>
-<a href="../../impressum.html#en">Legal notice</a>
-</nav>
-</footer>
+<footer><div>© jsksoft · <span lang="de">Diese Website verwendet keine Cookies und kein Tracking.</span><span lang="en">This website uses no cookies and no tracking.</span></div>
+<a href="../../impressum.html"><span lang="de">Impressum</span><span lang="en">Legal notice</span></a></footer>
 </body>
 </html>

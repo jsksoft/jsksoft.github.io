@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de" data-lang="de">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,37 +7,27 @@
 <meta name="description" content="Saitenklar stimmt deine Konzertgitarre über das Mikrofon des iPhones, Saite für Saite.">
 <link rel="icon" href="../icons/saitenklar.png">
 <link rel="apple-touch-icon" href="../icons/saitenklar.png">
-<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../style.css">
+<script src="../lang.js"></script>
 </head>
 <body>
-<header lang="de">
-<nav aria-label="Navigation">
-<a href="../index.html">Start</a>
-<a href="../saitenklar/index.html" aria-current="page">Saitenklar</a>
-<a href="../saitenklar/datenschutz/index.html">Datenschutz</a>
-<a href="../saitenklar/support/index.html">Support</a>
-</nav>
-<p class="lang"><strong>Deutsch</strong> · <a href="#en" hreflang="en">English</a></p>
-</header>
-<header lang="en">
-<nav aria-label="Navigation">
-<a href="../index.html#en">Home</a>
-<a href="../saitenklar/index.html#en" aria-current="page">Saitenklar</a>
-<a href="../saitenklar/datenschutz/index.html#en">Privacy</a>
-<a href="../saitenklar/support/index.html#en">Support</a>
-</nav>
-<p class="lang"><a href="#de" hreflang="de">Deutsch</a> · <strong>English</strong></p>
+<header>
+<nav aria-label="Navigation"><a href="../index.html"><span lang="de">Start</span><span lang="en">Home</span></a>
+<a href="index.html" aria-current="page">Saitenklar</a>
+<a href="datenschutz/index.html"><span lang="de">Datenschutz</span><span lang="en">Privacy</span></a>
+<a href="support/index.html">Support</a></nav>
+<div class="lang" role="group" aria-label="Language / Sprache"><button data-l="de" aria-pressed="false">Deutsch</button> · <button data-l="en" aria-pressed="false">English</button></div>
 </header>
 <main>
-<section lang="de" id="de">
-<div class="hero">
-<img src="../icons/saitenklar.png" alt="App-Icon von Saitenklar" width="128" height="128">
+<section class="hero">
+<img src="../icons/saitenklar.png" alt="Saitenklar App-Icon / app icon" width="128" height="128">
 <h1>Saitenklar</h1>
-<p>Gitarre stimmen, Saite für Saite. Zupfe eine Saite, und Saitenklar zeigt dir, ob du sie höher oder tiefer stimmen musst.</p>
-<!-- APP-STORE-LINK: Nach der Freigabe diese Zeile durch Link und offizielles App-Store-Logo ersetzen (deutsch). -->
-<p><span class="btn off">Bald im App Store</span></p>
-</div>
-<div class="card">
+<div lang="de"><p>Gitarre stimmen, Saite für Saite. Zupfe eine Saite, und Saitenklar zeigt dir, ob du sie höher oder tiefer stimmen musst.</p></div>
+<div lang="en"><p>Tune your guitar, string by string. Pluck a string, and Saitenklar shows you whether to tune it up or down.</p></div>
+<!-- APP-STORE-LINK: Nach der Freigabe diese Zeile durch Link und offizielles App-Store-Logo ersetzen (deutsch und englisch). -->
+<p><span class="btn off"><span lang="de">Bald im App Store</span><span lang="en">Coming soon to the App Store</span></span></p>
+</section>
+<section class="card" lang="de">
 <h2>Was Saitenklar kann</h2>
 <ul>
 <li><strong>Saite erkennen:</strong> Die App hört zu und erkennt selbst, welche Saite du zupfst. Du kannst die Saite auch von Hand wählen.</li>
@@ -49,18 +39,8 @@
 <li><strong>Dein Ton bleibt bei dir:</strong> Die App wertet ihn nur auf deinem Gerät aus. Sie nimmt nichts auf und sendet nichts, ohne Konto, Werbung und Tracking.</li>
 </ul>
 <p>Für die Standardstimmung E A D G H e, entwickelt für Konzertgitarren mit Nylonsaiten. Kostenlos, auf Deutsch und Englisch, für das iPhone ab iOS 26.</p>
-</div>
-<p class="links"><a href="datenschutz/index.html">Datenschutzerklärung</a> · <a href="support/index.html">Support und häufige Fragen</a></p>
 </section>
-<section lang="en" id="en">
-<div class="hero">
-<img src="../icons/saitenklar.png" alt="Saitenklar app icon" width="128" height="128">
-<h1>Saitenklar</h1>
-<p>Tune your guitar, string by string. Pluck a string, and Saitenklar shows you whether to tune it up or down.</p>
-<!-- APP-STORE-LINK: Nach der Freigabe diese Zeile durch Link und offizielles App-Store-Logo ersetzen (englisch). -->
-<p><span class="btn off">Coming soon to the App Store</span></p>
-</div>
-<div class="card">
+<section class="card" lang="en">
 <h2>What Saitenklar does</h2>
 <ul>
 <li><strong>Finds the string:</strong> the app listens and recognizes which string you pluck. You can also choose the string yourself.</li>
@@ -72,27 +52,10 @@
 <li><strong>Your sound stays with you:</strong> the app analyzes it only on your device. It doesn’t record or send anything, with no account, no advertising and no tracking.</li>
 </ul>
 <p>For standard tuning E A D G B e, made for classical guitars with nylon strings. Free, in German and English, for iPhone with iOS 26 or later.</p>
-</div>
-<p class="links"><a href="datenschutz/index.html#en">Privacy policy</a> · <a href="support/index.html#en">Support and FAQ</a></p>
 </section>
+<p class="links"><a href="datenschutz/index.html"><span lang="de">Datenschutzerklärung</span><span lang="en">Privacy policy</span></a> · <a href="support/index.html"><span lang="de">Support und häufige Fragen</span><span lang="en">Support and FAQ</span></a></p>
 </main>
-<footer lang="de">
-<p>© jsksoft · Diese Website verwendet keine Cookies und kein Tracking.</p>
-<nav aria-label="Fußzeile">
-<a href="../index.html">Start</a>
-<a href="../saitenklar/datenschutz/index.html">Datenschutz</a>
-<a href="../saitenklar/support/index.html">Support</a>
-<a href="../impressum.html">Impressum</a>
-</nav>
-</footer>
-<footer lang="en">
-<p>© jsksoft · This website uses no cookies and no tracking.</p>
-<nav aria-label="Footer">
-<a href="../index.html#en">Home</a>
-<a href="../saitenklar/datenschutz/index.html#en">Privacy</a>
-<a href="../saitenklar/support/index.html#en">Support</a>
-<a href="../impressum.html#en">Legal notice</a>
-</nav>
-</footer>
+<footer><div>© jsksoft · <span lang="de">Diese Website verwendet keine Cookies und kein Tracking.</span><span lang="en">This website uses no cookies and no tracking.</span></div>
+<a href="../impressum.html"><span lang="de">Impressum</span><span lang="en">Legal notice</span></a></footer>
 </body>
 </html>
