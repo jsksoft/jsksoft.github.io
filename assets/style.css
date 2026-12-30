@@ -1,0 +1,238 @@
+:root {
+  color-scheme: light dark;
+  --bg: #f2f2f7;
+  --cell: #fff;
+  --ink: #000;
+  --mute: #6c6c70;
+  --sep: #c6c6c8;
+  --tint: #3a47c4;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #000;
+    --cell: #1c1c1e;
+    --ink: #fff;
+    --mute: #98989f;
+    --sep: #38383a;
+    --tint: #8f9bff;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 17px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  -webkit-text-size-adjust: 100%;
+  overflow-wrap: break-word;
+}
+
+/* Sprachwahl ohne JavaScript: Mit #en in der Adresse erscheint Englisch, sonst Deutsch.
+   Browser ohne :has() überspringen diese Regel und zeigen Englisch unter Deutsch. */
+html:not(:has(#en:target)) [lang="en"],
+html:has(#en:target) [lang="de"] { display: none; }
+
+/* Beim Umschalten an den Seitenanfang, nicht erst zur Überschrift */
+#de,
+#en { scroll-margin-top: 50vh; }
+
+a { color: var(--tint); }
+
+a:focus-visible,
+summary:focus-visible {
+  outline: 3px solid var(--tint);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+header,
+main,
+footer {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Kopf und Fuß. Links im Kopf sind 44 px hoch, damit sie sich gut antippen lassen. */
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 12px;
+  padding-top: 10px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 16px;
+  font-size: 15px;
+}
+
+nav a,
+.lang a {
+  display: inline-block;
+  line-height: 44px;
+  text-decoration: none;
+}
+
+nav a[aria-current],
+.lang strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.lang {
+  margin: 0;
+  color: var(--mute);
+  font-size: 15px;
+}
+
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 16px;
+  padding-top: 16px;
+  padding-bottom: 32px;
+  color: var(--mute);
+  font-size: 14px;
+}
+
+footer p { margin: 0; }
+
+footer nav {
+  margin-left: auto;
+  font-size: 14px;
+}
+
+/* Text */
+h1 {
+  margin: 24px 0 12px;
+  font-size: clamp(26px, 8.2vw, 34px);
+  line-height: 1.15;
+}
+
+h2 {
+  margin: 32px 0 8px;
+  font-size: 22px;
+}
+
+p,
+li { margin: 0 0 12px; }
+
+ul { padding-left: 22px; }
+
+.links {
+  margin: 24px 0;
+  text-align: center;
+}
+
+/* Vorstellung einer App */
+.hero {
+  padding: 24px 0 8px;
+  text-align: center;
+}
+
+.hero img {
+  width: 128px;
+  height: 128px;
+  border-radius: 29px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, .2);
+}
+
+.hero p {
+  max-width: 30em;
+  margin: 0 auto 16px;
+  color: var(--mute);
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 999px;
+  background: var(--tint);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.btn.off { opacity: .5; }
+
+@media (prefers-color-scheme: dark) {
+  .btn { color: #000; }
+}
+
+/* Kästen und Fragen */
+.card {
+  margin: 16px 0;
+  padding: 8px 20px;
+  border-radius: 20px;
+  background: var(--cell);
+}
+
+.card h2 { margin-top: 16px; }
+
+.card details {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--sep);
+}
+
+.card details:last-child { border-bottom: 0; }
+
+summary {
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Liste der Apps */
+.apps {
+  margin: 16px 0 24px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: var(--cell);
+}
+
+.app {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 20px;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.app + .app { border-top: 1px solid var(--sep); }
+
+.app img {
+  flex: none;
+  border-radius: 16px;
+}
+
+.app strong {
+  display: block;
+  font-size: 20px;
+}
+
+.app small {
+  display: block;
+  color: var(--mute);
+  font-size: 15px;
+}
+
+.app em {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 1px 10px;
+  border: 1px solid var(--sep);
+  border-radius: 999px;
+  color: var(--mute);
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 600;
+}
