@@ -1,38 +1,76 @@
 <!DOCTYPE html>
-<html lang="de" data-lang="de">
+<html lang="de">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>jsksoft – Apps</title>
-<meta name="description" content="jsksoft – Apps: Kustode, Saitenklar">
+<meta name="description" content="jsksoft: Kustode, ein Lese-Tracker, und Saitenklar, eine App zum Stimmen der Gitarre.">
 <link rel="icon" href="icons/jsksoft.png">
 <link rel="apple-touch-icon" href="icons/jsksoft.png">
-<link rel="stylesheet" href="style.css">
-<script src="lang.js"></script>
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<header>
-<nav aria-label="Navigation"><a href="index.html" aria-current="page"><span lang="de">Start</span><span lang="en">Home</span></a>
+<header lang="de">
+<nav aria-label="Navigation">
+<a href="index.html" aria-current="page">Start</a>
 <a href="kustode/index.html">Kustode</a>
-<a href="saitenklar/index.html">Saitenklar</a></nav>
-<div class="lang" role="group" aria-label="Language / Sprache"><button data-l="de" aria-pressed="false">Deutsch</button> · <button data-l="en" aria-pressed="false">English</button></div>
+<a href="saitenklar/index.html">Saitenklar</a>
+</nav>
+<p class="lang"><strong>Deutsch</strong> · <a href="#en" hreflang="en">English</a></p>
+</header>
+<header lang="en">
+<nav aria-label="Navigation">
+<a href="index.html#en" aria-current="page">Home</a>
+<a href="kustode/index.html#en">Kustode</a>
+<a href="saitenklar/index.html#en">Saitenklar</a>
+</nav>
+<p class="lang"><a href="#de" hreflang="de">Deutsch</a> · <strong>English</strong></p>
 </header>
 <main>
+<section lang="de" id="de">
 <h1>jsksoft</h1>
-<p><span lang="de">Meine Apps:</span><span lang="en">My apps:</span></p>
+<p>Meine Apps:</p>
 <div class="apps">
 <a class="app" href="kustode/index.html">
 <img src="icons/kustode.png" alt="" width="72" height="72">
-<span><strong>Kustode</strong><small><span lang="de">Dein persönlicher Lese-Tracker für das iPhone</span><span lang="en">Your personal reading tracker for iPhone</span></small></span>
+<span><strong>Kustode</strong><small>Dein persönlicher Lese-Tracker für das iPhone</small></span>
 </a>
 <a class="app" href="saitenklar/index.html">
 <img src="icons/saitenklar.png" alt="" width="72" height="72">
-<span><strong>Saitenklar</strong><small><span lang="de">Gitarren-Stimm-App</span><span lang="en">Guitar tuner app</span></small><em><span lang="de">Bald verfügbar</span><span lang="en">Coming soon</span></em></span>
+<span><strong>Saitenklar</strong><small>Gitarre stimmen, Saite für Saite</small><em>Bald verfügbar</em></span>
 </a>
 </div>
-<p><span lang="de">Kontakt</span><span lang="en">Contact</span>: <a href="mailto:support@jsksoft.de">support@jsksoft.de</a></p>
+<p>Kontakt: <a href="mailto:support@jsksoft.de">support@jsksoft.de</a></p>
+</section>
+<section lang="en" id="en">
+<h1>jsksoft</h1>
+<p>My apps:</p>
+<div class="apps">
+<a class="app" href="kustode/index.html#en">
+<img src="icons/kustode.png" alt="" width="72" height="72">
+<span><strong>Kustode</strong><small>Your personal reading tracker for iPhone</small></span>
+</a>
+<a class="app" href="saitenklar/index.html#en">
+<img src="icons/saitenklar.png" alt="" width="72" height="72">
+<span><strong>Saitenklar</strong><small>Tune your guitar, string by string</small><em>Coming soon</em></span>
+</a>
+</div>
+<p>Contact: <a href="mailto:support@jsksoft.de">support@jsksoft.de</a></p>
+</section>
 </main>
-<footer><div>© jsksoft · <span lang="de">Diese Website verwendet keine Cookies und kein Tracking.</span><span lang="en">This website uses no cookies and no tracking.</span></div>
-<a href="impressum.html"><span lang="de">Impressum</span><span lang="en">Legal notice</span></a></footer>
+<footer lang="de">
+<p>© jsksoft · Diese Website verwendet keine Cookies und kein Tracking.</p>
+<nav aria-label="Fußzeile">
+<a href="index.html" aria-current="page">Start</a>
+<a href="impressum.html">Impressum</a>
+</nav>
+</footer>
+<footer lang="en">
+<p>© jsksoft · This website uses no cookies and no tracking.</p>
+<nav aria-label="Footer">
+<a href="index.html#en" aria-current="page">Home</a>
+<a href="impressum.html#en">Legal notice</a>
+</nav>
+</footer>
 </body>
 </html>
