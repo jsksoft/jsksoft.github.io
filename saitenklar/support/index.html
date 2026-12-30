@@ -1,36 +1,100 @@
 <!DOCTYPE html>
-<html lang="de" data-lang="de">
+<html lang="de">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Saitenklar – Support</title>
-<meta name="description" content="Saitenklar – Gitarren-Stimm-App / guitar tuner">
+<meta name="description" content="Hilfe zu Saitenklar: Mikrofon, unruhige Anzeige, Kammerton, Notennamen, Referenztöne und Kontakt.">
 <link rel="icon" href="../../icons/saitenklar.png">
 <link rel="apple-touch-icon" href="../../icons/saitenklar.png">
-<link rel="stylesheet" href="../../style.css">
-<script src="../../lang.js"></script>
+<link rel="stylesheet" href="../../assets/style.css">
 </head>
 <body>
-<header>
-<nav aria-label="Navigation"><a href="../../index.html"><span lang="de">Start</span><span lang="en">Home</span></a>
-<a href="../index.html">Saitenklar</a>
-<a href="../datenschutz/index.html"><span lang="de">Datenschutz</span><span lang="en">Privacy</span></a>
-<a href="../support/index.html">Support</a></nav>
-<div class="lang" role="group" aria-label="Language / Sprache"><button data-l="de" aria-pressed="false">Deutsch</button> · <button data-l="en" aria-pressed="false">English</button></div>
+<header lang="de">
+<nav aria-label="Navigation">
+<a href="../../index.html">Start</a>
+<a href="../../saitenklar/index.html">Saitenklar</a>
+<a href="../../saitenklar/datenschutz/index.html">Datenschutz</a>
+<a href="../../saitenklar/support/index.html" aria-current="page">Support</a>
+</nav>
+<p class="lang"><strong>Deutsch</strong> · <a href="#en" hreflang="en">English</a></p>
+</header>
+<header lang="en">
+<nav aria-label="Navigation">
+<a href="../../index.html#en">Home</a>
+<a href="../../saitenklar/index.html#en">Saitenklar</a>
+<a href="../../saitenklar/datenschutz/index.html#en">Privacy</a>
+<a href="../../saitenklar/support/index.html#en" aria-current="page">Support</a>
+</nav>
+<p class="lang"><a href="#de" hreflang="de">Deutsch</a> · <strong>English</strong></p>
 </header>
 <main>
-<section lang="de">
+<section lang="de" id="de">
 <h1>Support</h1>
 <p>Fragen, Fehler oder Wünsche? Schreib mir: <a href="mailto:support@jsksoft.de">support@jsksoft.de</a></p>
-<p><span class="placeholder">Platzhalter: Häufige Fragen folgen.</span></p>
+<p>In der App geht das auch über Einstellungen → „Support kontaktieren“. Die Mail enthält dann schon App-Version, iOS-Version und Gerätemodell. Du kannst diese Angaben vor dem Senden löschen.</p>
+<h2>Häufige Fragen</h2>
+<div class="card">
+<details><summary>Die App hört meine Gitarre nicht. Was kann ich tun?</summary>
+<p>Steht dort „Mikrofon ist ausgeschaltet“, fehlt die Erlaubnis. Tippe auf „iOS-Einstellungen öffnen“ und schalte „Mikrofon“ ein. Danach geht es in der App weiter.</p>
+<p>Steht dort „Mikrofon nicht verfügbar“, nutzt es vielleicht gerade ein Anruf oder eine andere App. Beende sie und tippe auf „Erneut versuchen“.</p>
+<p>Bleibt „Zupfe eine Saite“ stehen, halte das iPhone näher an die Gitarre und zupfe etwas kräftiger. Eine Hülle kann das Mikrofon verdecken.</p></details>
+<details><summary>Die Anzeige springt oder zeigt die falsche Saite.</summary>
+<p>Zupfe nur eine Saite und dämpfe die anderen mit der Hand. Stimmen, Musik und andere Geräusche im Raum können die Erkennung stören.</p>
+<p>Ist eine Saite stark verstimmt, zum Beispiel nach dem Aufziehen, hält die Automatik sie vielleicht für eine andere. Tippe dann auf den Knopf der Saite. Sie bleibt gewählt, bis du „Automatik“ wieder einschaltest.</p>
+<p>Neue Nylonsaiten dehnen sich noch. Es ist normal, dass sie sich in den ersten Tagen immer wieder verstimmen.</p></details>
+<details><summary>Was ist der Kammerton, und wann ändere ich ihn?</summary>
+<p>Der Kammerton a¹ ist der Ton, nach dem sich alle anderen richten. Üblich sind 440 Hz, das ist die Voreinstellung.</p>
+<p>Ändere ihn unter Einstellungen → „Kammerton“ nur, wenn du mit anderen spielst, die anders stimmen, zum Beispiel mit einem Orchester auf 442 Hz. Möglich sind 415 bis 466 Hz. Ein neuer Wert löscht die Häkchen, weil sich alle Zielfrequenzen ändern.</p></details>
+<details><summary>Warum heißt die 2. Saite H und nicht B?</summary>
+<p>Im Deutschen heißt dieser Ton H, international heißt er B. Gemeint ist dieselbe Saite. Unter Einstellungen → „Notennamen“ wählst du, was die App anzeigt.</p></details>
+<details><summary>Wie stimme ich mit den Referenztönen?</summary>
+<p>Wähle eine Saite und tippe auf „Ton abspielen“. Vergleiche den Ton mit deiner Saite und drehe am Wirbel, bis beide gleich klingen. Solange der Ton läuft, hört die App nicht zu. „Ton stoppen“ schaltet das Mikrofon wieder ein.</p>
+<p>Das geht auch ohne Mikrofonerlaubnis über „Mit Referenzton stimmen“. Hörst du nichts, stelle das iPhone lauter. Tiefe Töne klingen über Kopfhörer voller als über den Lautsprecher.</p></details>
+</div>
 </section>
-<section lang="en">
+<section lang="en" id="en">
 <h1>Support</h1>
 <p>Questions, bugs or ideas? Write to me: <a href="mailto:support@jsksoft.de">support@jsksoft.de</a></p>
-<p><span class="placeholder">Placeholder: frequently asked questions will follow.</span></p>
+<p>You can also do this in the app under Settings → “Contact Support”. The email then already contains the app version, iOS version and device model. You can delete these details before sending.</p>
+<h2>Frequently asked questions</h2>
+<div class="card">
+<details><summary>The app can’t hear my guitar. What can I do?</summary>
+<p>If it says “Microphone Is Off”, permission is missing. Tap “Open iOS Settings” and turn on “Microphone”. Then continue in the app.</p>
+<p>If it says “Microphone Unavailable”, a call or another app may be using it. End it and tap “Try Again”.</p>
+<p>If “Pluck a string” stays on the screen, hold the iPhone closer to the guitar and pluck a little harder. A case can cover the microphone.</p></details>
+<details><summary>The display jumps or shows the wrong string.</summary>
+<p>Pluck only one string and mute the others with your hand. Voices, music and other sounds in the room can interfere.</p>
+<p>If a string is far out of tune, for example right after restringing, automatic mode may take it for another one. Tap the button of that string. It stays selected until you turn “Automatic” back on.</p>
+<p>New nylon strings still stretch. It is normal for them to go out of tune again and again during the first few days.</p></details>
+<details><summary>What is concert pitch, and when should I change it?</summary>
+<p>Concert pitch A4 is the note all others are tuned to. 440 Hz is common and is the default.</p>
+<p>Change it under Settings → “Concert Pitch” only if you play with others who tune differently, for example an orchestra at 442 Hz. You can choose 415 to 466 Hz. A new value clears the checkmarks, because all target frequencies change.</p></details>
+<details><summary>Why is string 2 called H in some places?</summary>
+<p>In German this note is called H, internationally it is called B. Both mean the same string. Under Settings → “Note Names” you choose what the app shows.</p></details>
+<details><summary>How do I tune with the reference tones?</summary>
+<p>Choose a string and tap “Play Tone”. Compare the tone with your string and turn the tuning peg until both sound the same. The app doesn’t listen while the tone is playing. “Stop Tone” turns the microphone back on.</p>
+<p>This also works without microphone permission: tap “Tune with a Reference Tone”. If you hear nothing, turn up the volume. Low notes sound fuller on headphones than on the speaker.</p></details>
+</div>
 </section>
 </main>
-<footer><div>© jsksoft · <span lang="de">Diese Website verwendet keine Cookies und kein Tracking.</span><span lang="en">This website uses no cookies and no tracking.</span></div>
-<a href="../../impressum.html"><span lang="de">Impressum</span><span lang="en">Legal notice</span></a></footer>
+<footer lang="de">
+<p>© jsksoft · Diese Website verwendet keine Cookies und kein Tracking.</p>
+<nav aria-label="Fußzeile">
+<a href="../../index.html">Start</a>
+<a href="../../saitenklar/datenschutz/index.html">Datenschutz</a>
+<a href="../../saitenklar/support/index.html" aria-current="page">Support</a>
+<a href="../../impressum.html">Impressum</a>
+</nav>
+</footer>
+<footer lang="en">
+<p>© jsksoft · This website uses no cookies and no tracking.</p>
+<nav aria-label="Footer">
+<a href="../../index.html#en">Home</a>
+<a href="../../saitenklar/datenschutz/index.html#en">Privacy</a>
+<a href="../../saitenklar/support/index.html#en" aria-current="page">Support</a>
+<a href="../../impressum.html#en">Legal notice</a>
+</nav>
+</footer>
 </body>
 </html>
